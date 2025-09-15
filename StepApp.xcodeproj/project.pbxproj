@@ -6,47 +6,122 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3B44A1202E660A850051E258 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3B44A1172E660A850051E258 /* Assets.xcassets */; };
+		3B44A1222E660A850051E258 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3B44A11A2E660A850051E258 /* LaunchScreen.storyboard */; };
+		3B44A1232E660A850051E258 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3B44A11C2E660A850051E258 /* Main.storyboard */; };
+		3B44A1242E660A850051E258 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B44A1162E660A850051E258 /* AppDelegate.swift */; };
+		3B44A1252E660A850051E258 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B44A11D2E660A850051E258 /* SceneDelegate.swift */; };
+		3B44A1262E660A850051E258 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B44A11E2E660A850051E258 /* ViewController.swift */; };
+		3B67F4DE2E74C96F0027C3ED /* Pods_StepApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5DE33B22CB13E7B57D8EB03 /* Pods_StepApp.framework */; };
+		3B67F4DF2E74C96F0027C3ED /* Pods_StepApp.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A5DE33B22CB13E7B57D8EB03 /* Pods_StepApp.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3B67F4E12E74D4D70027C3ED /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B67F4E02E74D4CD0027C3ED /* Item.swift */; };
+		3B67F4E32E74D79B0027C3ED /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B67F4E22E74D79B0027C3ED /* Category.swift */; };
+		3B8CC25C2E70357C00A2F29A /* CategoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8CC25B2E70357C00A2F29A /* CategoryViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3B67F4DD2E74A5D90027C3ED /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3B67F4DF2E74C96F0027C3ED /* Pods_StepApp.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		3B44A1162E660A850051E258 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3B44A1172E660A850051E258 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B44A1182E660A850051E258 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3B44A1192E660A850051E258 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3B44A11B2E660A850051E258 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3B44A11D2E660A850051E258 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		3B44A11E2E660A850051E258 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		3B67F4E02E74D4CD0027C3ED /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		3B67F4E22E74D79B0027C3ED /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
 		3B6C526E2E646F2200BC7E60 /* StepApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StepApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B7858E82E74A00C00A5F287 /* Realm.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Realm.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B7858EC2E74A01B00A5F287 /* RealmSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = RealmSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B8CC25B2E70357C00A2F29A /* CategoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryViewController.swift; sourceTree = "<group>"; };
+		9A95FA6BE6B470E5AB010F4B /* Pods-StepApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StepApp.release.xcconfig"; path = "Target Support Files/Pods-StepApp/Pods-StepApp.release.xcconfig"; sourceTree = "<group>"; };
+		A5DE33B22CB13E7B57D8EB03 /* Pods_StepApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_StepApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7F8C2E0E860175BB9B566FE /* Pods-StepApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StepApp.debug.xcconfig"; path = "Target Support Files/Pods-StepApp/Pods-StepApp.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		3B6C52802E646F2400BC7E60 /* Exceptions for "StepApp" folder in "StepApp" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 3B6C526D2E646F2200BC7E60 /* StepApp */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		3B6C52702E646F2200BC7E60 /* StepApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				3B6C52802E646F2400BC7E60 /* Exceptions for "StepApp" folder in "StepApp" target */,
-			);
-			path = StepApp;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3B6C526B2E646F2200BC7E60 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3B67F4DE2E74C96F0027C3ED /* Pods_StepApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1B5FCF32E3A6611780B52560 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F7F8C2E0E860175BB9B566FE /* Pods-StepApp.debug.xcconfig */,
+				9A95FA6BE6B470E5AB010F4B /* Pods-StepApp.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		3B44A11F2E660A850051E258 /* StepApp */ = {
+			isa = PBXGroup;
+			children = (
+				3B44A11D2E660A850051E258 /* SceneDelegate.swift */,
+				3B44A1162E660A850051E258 /* AppDelegate.swift */,
+				3B44A1172E660A850051E258 /* Assets.xcassets */,
+				3B44A1182E660A850051E258 /* Info.plist */,
+				3B44A11A2E660A850051E258 /* LaunchScreen.storyboard */,
+				3B44A1272E660A890051E258 /* View */,
+				3B44A1282E660A920051E258 /* Controller */,
+				3B44A1292E660A930051E258 /* Model */,
+			);
+			path = StepApp;
+			sourceTree = "<group>";
+		};
+		3B44A1272E660A890051E258 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3B44A11C2E660A850051E258 /* Main.storyboard */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3B44A1282E660A920051E258 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				3B44A11E2E660A850051E258 /* ViewController.swift */,
+				3B8CC25B2E70357C00A2F29A /* CategoryViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		3B44A1292E660A930051E258 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				3B67F4E02E74D4CD0027C3ED /* Item.swift */,
+				3B67F4E22E74D79B0027C3ED /* Category.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
 		3B6C52652E646F2200BC7E60 = {
 			isa = PBXGroup;
 			children = (
-				3B6C52702E646F2200BC7E60 /* StepApp */,
+				3B44A11F2E660A850051E258 /* StepApp */,
 				3B6C526F2E646F2200BC7E60 /* Products */,
+				1B5FCF32E3A6611780B52560 /* Pods */,
+				AA62A31DFF644772433749CA /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +133,16 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		AA62A31DFF644772433749CA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3B7858EC2E74A01B00A5F287 /* RealmSwift.framework */,
+				3B7858E82E74A00C00A5F287 /* Realm.framework */,
+				A5DE33B22CB13E7B57D8EB03 /* Pods_StepApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,20 +150,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3B6C52812E646F2400BC7E60 /* Build configuration list for PBXNativeTarget "StepApp" */;
 			buildPhases = (
+				0CF2EFA5DE67472E010CF5C1 /* [CP] Check Pods Manifest.lock */,
 				3B6C526A2E646F2200BC7E60 /* Sources */,
 				3B6C526B2E646F2200BC7E60 /* Frameworks */,
 				3B6C526C2E646F2200BC7E60 /* Resources */,
+				3B67F4DD2E74A5D90027C3ED /* Embed Frameworks */,
+				B88FFE401A21A1131583A628 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				3B6C52702E646F2200BC7E60 /* StepApp */,
-			);
 			name = StepApp;
-			packageProductDependencies = (
-			);
 			productName = StepApp;
 			productReference = 3B6C526E2E646F2200BC7E60 /* StepApp.app */;
 			productType = "com.apple.product-type.application";
@@ -122,30 +205,102 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3B44A1202E660A850051E258 /* Assets.xcassets in Resources */,
+				3B44A1222E660A850051E258 /* LaunchScreen.storyboard in Resources */,
+				3B44A1232E660A850051E258 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0CF2EFA5DE67472E010CF5C1 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-StepApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B88FFE401A21A1131583A628 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-StepApp/Pods-StepApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-StepApp/Pods-StepApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-StepApp/Pods-StepApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3B6C526A2E646F2200BC7E60 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3B8CC25C2E70357C00A2F29A /* CategoryViewController.swift in Sources */,
+				3B67F4E12E74D4D70027C3ED /* Item.swift in Sources */,
+				3B44A1242E660A850051E258 /* AppDelegate.swift in Sources */,
+				3B44A1252E660A850051E258 /* SceneDelegate.swift in Sources */,
+				3B44A1262E660A850051E258 /* ViewController.swift in Sources */,
+				3B67F4E32E74D79B0027C3ED /* Category.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		3B44A11A2E660A850051E258 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3B44A1192E660A850051E258 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		3B44A11C2E660A850051E258 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3B44A11B2E660A850051E258 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		3B6C52822E646F2400BC7E60 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F7F8C2E0E860175BB9B566FE /* Pods-StepApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F95TQFH8K3;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = StepApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -168,12 +323,14 @@
 		};
 		3B6C52832E646F2400BC7E60 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9A95FA6BE6B470E5AB010F4B /* Pods-StepApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F95TQFH8K3;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = StepApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

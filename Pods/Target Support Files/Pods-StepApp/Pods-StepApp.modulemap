@@ -1,0 +1,6 @@
+framework module Pods_StepApp {
+  umbrella header "Pods-StepApp-umbrella.h"
+
+  export *
+  module * { export * }
+}
